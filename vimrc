@@ -31,6 +31,7 @@ filetype plugin indent on    " required
 set tabstop=4
 set softtabstop=4
 set expandtab
+set showmatch
 
 " custom settings for ide/linter
 syntax on
